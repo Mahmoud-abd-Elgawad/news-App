@@ -1,14 +1,43 @@
-A new Flutter project.
+# News App
 
-## Getting Started
+A modern News Application built with Flutter that provides users with the latest news through a clean and responsive interface.
 
-This project is a starting point for a Flutter application.
+## Features
 
-A few resources to get you started if this is your first Flutter project:
+- Browse the latest news
+- Search for news
+- Browse news by categories
+- Arabic & English language support
+- Light & Dark Mode
+- Responsive UI
+- REST API integration
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## Technologies
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+- Flutter
+- Dart
+- REST API
+- JSON
+- Provider
+- Shared Preferences
+
+##  Architecture
+
+The application is built using a clean and organized project structure to make the code easier to maintain and extend.
+
+##  Screenshots
+
+Screenshots of the application will be added here.
+
+##  Getting Started
+
+### Requirements
+
+- Flutter SDK
+- Dart SDK
+- Android Studio or VS Code
+
+### Installation
+
+```bash
+git clone https://github.com/Mahmoud-abd-Elgawad/news-App.git
