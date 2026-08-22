@@ -27,7 +27,17 @@ The application is built using a clean and organized project structure to make t
 
 ##  Screenshots
 
-Screenshots of the application will be added here.
+###  Home
+![Home](home.png)
+
+###  Categories
+![Categories](categories.png)
+
+###  News Details
+![News Details](details.png)
+
+###  Dark Mode
+![Dark Mode](dark-mode.png)
 
 ##  Getting Started
 
